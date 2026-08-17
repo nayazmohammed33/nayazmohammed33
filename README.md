@@ -62,7 +62,7 @@ I regularly practice coding problems to improve my:
 
 ### 🏆 LeetCode
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/nayazmohammed43/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/nayazmohammed93/)
 
 I use LeetCode to continuously improve my problem-solving and DSA skills.
 
