@@ -43,13 +43,12 @@ I regularly practice coding problems to improve my:
 - JavaScript / TypeScript
 - Logical Thinking
 
-🔗 **LeetCode:** 
+🔗 **LeetCode:** https://leetcode.com/u/nayazmohammed93/
 
 ---
 
 ## 📌 Featured Projects
 
-Coming soon...
 
 > Building and documenting projects that demonstrate my skills in React, TypeScript and JavaScript.
 
